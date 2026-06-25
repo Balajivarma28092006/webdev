@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">    
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend align="center">Student Registration Form</legend>
+
+
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="Enter username" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter email" required><br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter phone number" required><br><br>
+
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" required>
+            <label for="female">Female</label><br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required><br><br>
+
+            <label for="course">Course:</label>
+            <select id="course" name="course" required>
+                <option value="">Select Course</option>
+                <option>CSE-AIML</option>
+                <option>CSE-BIGDATA</option>
+                <option>CSE-CLOUD</option>
+                <option>CSE-CYBERSECURITY</option>
+            </select><br><br>
+
+            <label for="cgpa">CGPA:</label>
+            <input type="number" id="cgpa" name="cgpa" step="0.01" min="0" max="10" placeholder="Enter CGPA" required><br><br>
+
+            <label for="resume">Resume:</label>
+            <input type="file" id="resume" name="resume"><br><br>
+
+            <label for="address">Address:</label><br>
+            <textarea id="address" rows="4" cols="50" placeholder="Enter address"></textarea><br><br>
+            <div class="terms">
+            <input type="checkbox" id="terms" required>
+            <label for="terms">I agree to the terms and conditions</label>
+            </div>
+
+            <br><br><input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+
+        </fieldset>
+    </form>
+</body>
+</html>
